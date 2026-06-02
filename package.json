@@ -1,0 +1,24 @@
+{
+  "name": "company-chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.1.48",
+    "@langchain/textsplitters": "^1.0.1",
+    "langchain": "^1.4.4",
+    "pdf-parse": "^2.4.5",
+    "pdf-to-text": "^0.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/pdf-parse": "^1.1.5"
+  }
+}

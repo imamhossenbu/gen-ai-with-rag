@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",                 /* আপনার package.json এ type: commonjs আছে, তাই এটি খুবই জরুরি */
+    "moduleResolution": "node",           /* নোড মডিউল রেজোলিউশন চালু করার জন্য */
+    "esModuleInterop": true,              /* CommonJS ও ES Modules এর ঝামেলা দূর করতে */
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["node"]                     /* TypeScript-কে নোডের বিল্ট-ইন টাইপ চিনিয়ে দেওয়ার জন্য */
+  },
+  "include": ["**/*.ts"]
+}
