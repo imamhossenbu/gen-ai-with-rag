@@ -1,10 +1,12 @@
+
 import { indexTheDocument } from "./prepare";
 
 const filePath: string = './company_policy.pdf';
 
 
 async function startIndexing() {
-    const documents = await indexTheDocument(filePath);
+   await indexTheDocument(filePath);
+   
 }
 
 startIndexing().catch(err => {
